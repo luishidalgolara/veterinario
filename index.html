@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioVet - Sistema Integral Veterinario</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="veterinary-finder.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <div class="brand-icon">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-name">BioVet</span>
+                    <span class="brand-pro">Pro</span>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#dashboard" class="nav-link active">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Dashboard</span>
+                </a></li>
+                <li><a href="#weight-monitor" class="nav-link">
+                    <i class="fas fa-weight-scale"></i>
+                    <span>Monitor Peso</span>
+                </a></li>
+                <li><a href="#clinic-system" class="nav-link">
+                    <i class="fas fa-clinic-medical"></i>
+                    <span>Sistema Clínica</span>
+                </a></li>
+                <li><a href="#vaccine-manager" class="nav-link">
+                    <i class="fas fa-syringe"></i>
+                    <span>Gestión Vacunas</span>
+                </a></li>
+                <li><a href="#ai-diagnosis" class="nav-link">
+                    <i class="fas fa-brain"></i>
+                    <span>Diagnóstico IA</span>
+                </a></li>
+                <li><a href="#veterinary-finder" class="nav-link">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Encuentra Veterinario</span>
+                </a></li>
+            </ul>
+            <div class="nav-profile">
+                <div class="profile-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="profile-info">
+                    <span class="profile-name">Dr. María García</span>
+                    <span class="profile-role">Veterinaria Principal</span>
+                </div>
+            </div>
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Container -->
+    <main class="main-container">
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="section active">
+            <div class="section-header">
+                <div class="section-title">
+                    <h1>Dashboard Principal</h1>
+                    <p>Gestión integral para tu clínica veterinaria</p>
+                </div>
+                <div class="section-actions">
+                    <button class="btn btn-secondary">
+                        <i class="fas fa-download"></i>
+                        Exportar Datos
+                    </button>
+                    <button class="btn btn-primary">
+                        <i class="fas fa-plus"></i>
+                        Nuevo Paciente
+                    </button>
+                </div>
+            </div>
+
+            <!-- Quick Stats -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon patients">
+                        <i class="fas fa-paw"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>156</h3>
+                        <p>Pacientes Activos</p>
+                        <span class="stat-change positive">+12 este mes</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon appointments">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>24</h3>
+                        <p>Citas Hoy</p>
+                        <span class="stat-change neutral">3 pendientes</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon revenue">
+                        <i class="fas fa-chart-trending-up"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>$2.4M</h3>
+                        <p>Ingresos Mensuales</p>
+                        <span class="stat-change positive">+8.2%</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon alerts">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>8</h3>
+                        <p>Alertas Médicas</p>
+                        <span class="stat-change warning">2 urgentes</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Feature Cards -->
+            <div class="features-grid">
+                <div class="feature-card" onclick="showSection('weight-monitor')">
+                    <div class="feature-header">
+                        <div class="feature-icon weight">
+                            <i class="fas fa-weight-scale"></i>
+                        </div>
+                        <div class="feature-badge">
+                            <span>25 monitoreadas</span>
+                        </div>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Monitor de Peso</h3>
+                        <p>Análisis automático de sobrepeso con planes alimenticios personalizados y seguimiento en tiempo real</p>
+                    </div>
+                    <div class="feature-footer">
+                        <div class="feature-progress">
+                            <div class="progress-bar" style="width: 75%"></div>
+                        </div>
+                        <span class="feature-action">Ver Detalles <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+
+                <div class="feature-card" onclick="showSection('clinic-system')">
+                    <div class="feature-header">
+                        <div class="feature-icon clinic">
+                            <i class="fas fa-clinic-medical"></i>
+                        </div>
+                        <div class="feature-badge">
+                            <span>12 citas hoy</span>
+                        </div>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Sistema Clínica</h3>
+                        <p>Gestión completa de citas, cobros, fichas médicas e inventario integrado</p>
+                    </div>
+                    <div class="feature-footer">
+                        <div class="feature-progress">
+                            <div class="progress-bar" style="width: 60%"></div>
+                        </div>
+                        <span class="feature-action">Gestionar <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+
+                <div class="feature-card" onclick="showSection('vaccine-manager')">
+                    <div class="feature-header">
+                        <div class="feature-icon vaccine">
+                            <i class="fas fa-syringe"></i>
+                        </div>
+                        <div class="feature-badge">
+                            <span>8 recordatorios</span>
+                        </div>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Gestión Vacunas</h3>
+                        <p>Automatización de vacunas, controles periódicos y tratamientos programados</p>
+                    </div>
+                    <div class="feature-footer">
+                        <div class="feature-progress">
+                            <div class="progress-bar" style="width: 90%"></div>
+                        </div>
+                        <span class="feature-action">Programar <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+
+                <div class="feature-card" onclick="showSection('ai-diagnosis')">
+                    <div class="feature-header">
+                        <div class="feature-icon ai">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="feature-badge">
+                            <span>95% precisión</span>
+                        </div>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Diagnóstico IA</h3>
+                        <p>Análisis inteligente de síntomas y sugerencias de tratamiento basadas en IA</p>
+                    </div>
+                    <div class="feature-footer">
+                        <div class="feature-progress">
+                            <div class="progress-bar" style="width: 85%"></div>
+                        </div>
+                        <span class="feature-action">Analizar <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Weight Monitor Section -->
+        <section id="weight-monitor" class="section">
+            <div class="section-header">
+                <div class="section-title">
+                    <h1>Monitor de Peso de Mascotas</h1>
+                    <p>Seguimiento avanzado del peso y condición corporal</p>
+                </div>
+                <div class="section-actions">
+                    <button class="btn btn-secondary">
+                        <i class="fas fa-filter"></i>
+                        Filtros
+                    </button>
+                    <button class="btn btn-primary" onclick="openModal('addPetModal')">
+                        <i class="fas fa-plus"></i>
+                        Agregar Mascota
+                    </button>
+                </div>
+            </div>
+
+            <div class="weight-dashboard">
+                <div class="weight-card premium">
+                    <div class="card-header">
+                        <div class="pet-profile">
+                            <div class="pet-avatar">
+                                <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=100&h=100&fit=crop&crop=face" alt="Max" class="pet-image">
+                                <div class="pet-status overweight">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                </div>
+                            </div>
+                            <div class="pet-info">
+                                <h3>Max</h3>
+                                <p>Golden Retriever • 3 años • Macho</p>
+                                <div class="weight-status overweight">
+                                    <i class="fas fa-weight-scale"></i>
+                                    <span>Sobrepeso</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-menu">
+                            <button class="menu-btn">
+                                <i class="fas fa-ellipsis-v"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="weight-metrics">
+                        <div class="metric">
+                            <span class="metric-label">Peso Actual</span>
+                            <span class="metric-value">33.2 kg</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Peso Ideal</span>
+                            <span class="metric-value">28.5 kg</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Progreso</span>
+                            <span class="metric-value">-1.2 kg</span>
+                        </div>
+                    </div>
+
+                    <div class="weight-chart">
+                        <canvas id="weightChart1"></canvas>
+                    </div>
+
+                    <div class="card-actions">
+                        <button class="btn btn-outline">
+                            <i class="fas fa-utensils"></i>
+                            Plan Alimenticio
+                        </button>
+                        <button class="btn btn-primary" onclick="openModal('uploadPhotoModal')">
+                            <i class="fas fa-camera"></i>
+                            Subir Foto
+                        </button>
+                    </div>
+                </div>
+
+                <div class="weight-card">
+                    <div class="card-header">
+                        <div class="pet-profile">
+                            <div class="pet-avatar">
+                                <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=100&h=100&fit=crop&crop=face" alt="Luna" class="pet-image">
+                                <div class="pet-status normal">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                            <div class="pet-info">
+                                <h3>Luna</h3>
+                                <p>Persa • 2 años • Hembra</p>
+                                <div class="weight-status normal">
+                                    <i class="fas fa-heart"></i>
+                                    <span>Peso Normal</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-menu">
+                            <button class="menu-btn">
+                                <i class="fas fa-ellipsis-v"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="weight-metrics">
+                        <div class="metric">
+                            <span class="metric-label">Peso Actual</span>
+                            <span class="metric-value">4.1 kg</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Peso Ideal</span>
+                            <span class="metric-value">4.0 kg</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Progreso</span>
+                            <span class="metric-value">+0.1 kg</span>
+                        </div>
+                    </div>
+
+                    <div class="weight-chart">
+                        <canvas id="weightChart2"></canvas>
+                    </div>
+
+                    <div class="card-actions">
+                        <button class="btn btn-outline">
+                            <i class="fas fa-utensils"></i>
+                            Plan Alimenticio
+                        </button>
+                        <button class="btn btn-primary" onclick="openModal('uploadPhotoModal')">
+                            <i class="fas fa-camera"></i>
+                            Subir Foto
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Clinic System Section -->
+        <section id="clinic-system" class="section">
+            <div class="section-header">
+                <div class="section-title">
+                    <h1>Sistema de Clínica</h1>
+                    <p>Gestión integral de la práctica veterinaria</p>
+                </div>
+            </div>
+
+            <div class="clinic-tabs">
+                <button class="tab-btn active" onclick="showTab('appointments')">
+                    <i class="fas fa-calendar-check"></i>
+                    <span>Citas</span>
+                </button>
+                <button class="tab-btn" onclick="showTab('billing')">
+                    <i class="fas fa-receipt"></i>
+                    <span>Cobros</span>
+                </button>
+                <button class="tab-btn" onclick="showTab('medical-records')">
+                    <i class="fas fa-file-medical"></i>
+                    <span>Fichas</span>
+                </button>
+                <button class="tab-btn" onclick="showTab('inventory')">
+                    <i class="fas fa-boxes"></i>
+                    <span>Inventario</span>
+                </button>
+                <button class="tab-btn" onclick="showTab('sales')">
+                    <i class="fas fa-chart-bar"></i>
+                    <span>Ventas</span>
+                </button>
+            </div>
+
+            <div id="appointments" class="tab-content active">
+                <div class="content-header">
+                    <h3>Citas de Hoy</h3>
+                    <button class="btn btn-primary" onclick="openModal('newAppointmentModal')">
+                        <i class="fas fa-plus"></i>
+                        Nueva Cita
+                    </button>
+                </div>
+                
+                <div class="appointments-grid">
+                    <div class="appointment-card">
+                        <div class="appointment-time">
+                            <span class="time">09:00</span>
+                            <span class="duration">30 min</span>
+                        </div>
+                        <div class="appointment-info">
+                            <h4>Max - Control General</h4>
+                            <p><i class="fas fa-user"></i> Carlos Mendoza</p>
+                            <p><i class="fas fa-phone"></i> +56 9 8765 4321</p>
+                        </div>
+                        <div class="appointment-status pending">
+                            <i class="fas fa-clock"></i>
+                            <span>Pendiente</span>
+                        </div>
+                    </div>
+
+                    <div class="appointment-card">
+                        <div class="appointment-time">
+                            <span class="time">10:30</span>
+                            <span class="duration">45 min</span>
+                        </div>
+                        <div class="appointment-info">
+                            <h4>Luna - Vacunación</h4>
+                            <p><i class="fas fa-user"></i> María González</p>
+                            <p><i class="fas fa-phone"></i> +56 9 1234 5678</p>
+                        </div>
+                        <div class="appointment-status completed">
+                            <i class="fas fa-check"></i>
+                            <span>Completada</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="billing" class="tab-content">
+                <div class="billing-dashboard">
+                    <div class="billing-summary">
+                        <div class="summary-card revenue">
+                            <div class="summary-icon">
+                                <i class="fas fa-dollar-sign"></i>
+                            </div>
+                            <div class="summary-content">
+                                <h3>$125.000</h3>
+                                <p>Ingresos del Día</p>
+                                <span class="summary-change positive">+15.2%</span>
+                            </div>
+                        </div>
+                        
+                        <div class="summary-card pending">
+                            <div class="summary-icon">
+                                <i class="fas fa-hourglass-half"></i>
+                            </div>
+                            <div class="summary-content">
+                                <h3>$45.000</h3>
+                                <p>Facturas Pendientes</p>
+                                <span class="summary-change neutral">5 facturas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="medical-records" class="tab-content">
+                <div class="content-header">
+                    <div class="search-container">
+                        <div class="search-input">
+                            <i class="fas fa-search"></i>
+                            <input type="text" placeholder="Buscar mascota por nombre o dueño...">
+                        </div>
+                        <button class="btn btn-secondary">
+                            <i class="fas fa-filter"></i>
+                            Filtros
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="records-grid">
+                    <div class="record-card">
+                        <div class="record-avatar">
+                            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=60&h=60&fit=crop&crop=face" alt="Max">
+                        </div>
+                        <div class="record-info">
+                            <h4>Max</h4>
+                            <p>Golden Retriever • 3 años</p>
+                            <span class="last-visit">Última visita: 15/07/2025</span>
+                        </div>
+                        <div class="record-actions">
+                            <button class="btn btn-outline btn-sm">
+                                <i class="fas fa-eye"></i>
+                                Ver Ficha
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="inventory" class="tab-content">
+                <div class="inventory-grid">
+                    <div class="inventory-card">
+                        <div class="inventory-header">
+                            <h4>Vacuna Rabia</h4>
+                            <div class="stock-status normal">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Stock Normal</span>
+                            </div>
+                        </div>
+                        <div class="inventory-details">
+                            <p>Stock actual: <strong>15 unidades</strong></p>
+                            <p>Mínimo requerido: <strong>5 unidades</strong></p>
+                        </div>
+                        <div class="inventory-progress">
+                            <div class="progress-bar" style="width: 75%"></div>
+                        </div>
+                    </div>
+
+                    <div class="inventory-card">
+                        <div class="inventory-header">
+                            <h4>Antiparasitario</h4>
+                            <div class="stock-status low">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <span>Stock Bajo</span>
+                            </div>
+                        </div>
+                        <div class="inventory-details">
+                            <p>Stock actual: <strong>3 unidades</strong></p>
+                            <p>Mínimo requerido: <strong>10 unidades</strong></p>
+                        </div>
+                        <div class="inventory-progress">
+                            <div class="progress-bar warning" style="width: 30%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="sales" class="tab-content">
+                <div class="sales-dashboard">
+                    <h3>Ventas del Mes</h3>
+                    <div class="sales-chart">
+                        <canvas id="salesChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vaccine Manager Section -->
+        <section id="vaccine-manager" class="section">
+            <div class="section-header">
+                <div class="section-title">
+                    <h1>Gestión de Vacunas y Tratamientos</h1>
+                    <p>Control y programación de tratamientos médicos</p>
+                </div>
+            </div>
+
+            <div class="vaccine-dashboard">
+                <div class="reminders-panel">
+                    <div class="panel-header">
+                        <h3>Recordatorios Próximos</h3>
+                        <button class="btn btn-secondary btn-sm">
+                            <i class="fas fa-bell"></i>
+                            Configurar Alertas
+                        </button>
+                    </div>
+                    
+                    <div class="reminders-list">
+                        <div class="reminder-card urgent">
+                            <div class="reminder-icon">
+                                <i class="fas fa-syringe"></i>
+                            </div>
+                            <div class="reminder-content">
+                                <h4>Vacuna Rabia - Max</h4>
+                                <p>Vence: 28/07/2025</p>
+                                <span class="reminder-time">En 2 días</span>
+                            </div>
+                            <div class="reminder-actions">
+                                <button class="btn btn-primary btn-sm">Programar</button>
+                            </div>
+                        </div>
+
+                        <div class="reminder-card">
+                            <div class="reminder-icon">
+                                <i class="fas fa-tooth"></i>
+                            </div>
+                            <div class="reminder-content">
+                                <h4>Limpieza Dental - Luna</h4>
+                                <p>Programada: 30/07/2025</p>
+                                <span class="reminder-time">En 4 días</span>
+                            </div>
+                            <div class="reminder-actions">
+                                <button class="btn btn-outline btn-sm">Ver Detalle</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calendar-panel">
+                    <div class="panel-header">
+                        <h3>Calendario de Tratamientos</h3>
+                        <div class="calendar-controls">
+                            <button class="calendar-nav">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <span class="calendar-month">Julio 2025</span>
+                            <button class="calendar-nav">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="mini-calendar">
+                        <div class="calendar-grid">
+                            <!-- Calendar days will be generated by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Diagnosis Section -->
+        <section id="ai-diagnosis" class="section">
+            <div class="section-header">
+                <div class="section-title">
+                    <h1>Diagnóstico Asistido por IA</h1>
+                    <p>Análisis inteligente de síntomas y sugerencias de tratamiento</p>
+                </div>
+            </div>
+
+            <div class="diagnosis-layout">
+                <div class="symptoms-panel">
+                    <div class="panel-header">
+                        <h3>Ingreso de Síntomas</h3>
+                        <div class="ai-badge">
+                            <i class="fas fa-robot"></i>
+                            <span>IA Avanzada</span>
+                        </div>
+                    </div>
+                    
+                    <form class="symptoms-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Especie</label>
+                                <select class="form-select">
+                                    <option>Canino</option>
+                                    <option>Felino</option>
+                                    <option>Otro</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Edad</label>
+                                <input type="number" class="form-input" placeholder="Años">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Peso</label>
+                                <input type="number" class="form-input" placeholder="Kg">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Temperatura</label>
+                                <input type="number" class="form-input" placeholder="°C">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Síntomas Observados</label>
+                            <textarea class="form-textarea" placeholder="Describe detalladamente los síntomas observados..."></textarea>
+                        </div>
+                        
+                        <div class="symptoms-checklist">
+                            <h4>Síntomas Comunes:</h4>
+                            <div class="checkbox-grid">
+                                <label class="checkbox-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Vómito</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Diarrea</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Fiebre</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Pérdida de apetito</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Letargo</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Dificultad respiratoria</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <button type="button" class="btn btn-primary btn-large" onclick="runDiagnosis()">
+                            <i class="fas fa-brain"></i>
+                            Analizar con IA
+                        </button>
+                    </form>
+                </div>
+
+                <div class="diagnosis-results">
+                    <div class="panel-header">
+                        <h3>Resultados del Análisis</h3>
+                        <div class="confidence-indicator">
+                            <span>Confianza: </span>
+                            <div class="confidence-bar">
+                                <div class="confidence-fill" style="width: 0%"></div>
+                            </div>
+                            <span class="confidence-value">0%</span>
+                        </div>
+                    </div>
+                    
+                    <div id="diagnosisResults" class="results-content">
+                        <div class="results-placeholder">
+                            <div class="placeholder-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h4>Listo para Analizar</h4>
+                            <p>Completa la información de síntomas para obtener un diagnóstico asistido por IA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Veterinary Finder Section -->
+        <section id="veterinary-finder" class="section">
+            <div class="section-header">
+                <div class="section-title">
+                    <h1>Encuentra tu Veterinario Más Cercano</h1>
+                    <p>Conecta con veterinarios profesionales en tu área</p>
+                </div>
+                <div class="section-actions">
+                    <button class="btn btn-secondary" onclick="getCurrentLocation()">
+                        <i class="fas fa-location-arrow"></i>
+                        Mi Ubicación
+                    </button>
+                    <button class="btn btn-primary" onclick="openModal('addVetModal')">
+                        <i class="fas fa-plus"></i>
+                        Agregar Veterinaria
+                    </button>
+                </div>
+            </div>
+
+            <!-- Search and Filter Panel -->
+            <div class="finder-controls">
+                <div class="search-container">
+                    <div class="search-input">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="vetSearch" placeholder="Buscar por nombre, especialidad o ubicación...">
+                    </div>
+                </div>
+                
+                <div class="filter-container">
+                    <select id="distanceFilter" class="filter-select">
+                        <option value="">Cualquier distancia</option>
+                        <option value="1">Hasta 1 km</option>
+                        <option value="3">Hasta 3 km</option>
+                        <option value="5">Hasta 5 km</option>
+                        <option value="10">Hasta 10 km</option>
+                    </select>
+                    
+                    <select id="specialtyFilter" class="filter-select">
+                        <option value="">Todas las especialidades</option>
+                        <option value="general">Medicina General</option>
+                        <option value="surgery">Cirugía</option>
+                        <option value="exotic">Animales Exóticos</option>
+                        <option value="emergency">Emergencias 24h</option>
+                        <option value="dentistry">Odontología</option>
+                    </select>
+                    
+                    <select id="ratingFilter" class="filter-select">
+                        <option value="">Cualquier calificación</option>
+                        <option value="4.5">4.5+ estrellas</option>
+                        <option value="4.0">4.0+ estrellas</option>
+                        <option value="3.5">3.5+ estrellas</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Map and Results Layout -->
+            <div class="finder-layout">
+                <!-- Veterinary Cards Grid -->
+                <div class="veterinary-results">
+                    <div class="results-header">
+                        <h3 id="resultsCount">Cargando veterinarias...</h3>
+                        <div class="view-toggles">
+                            <button class="view-btn active" data-view="grid">
+                                <i class="fas fa-th"></i>
+                            </button>
+                            <button class="view-btn" data-view="list">
+                                <i class="fas fa-list"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div id="veterinaryGrid" class="veterinary-grid">
+                        <!-- Veterinary cards will be loaded here -->
+                    </div>
+                </div>
+
+                <!-- Interactive Map -->
+                <div class="map-panel">
+                    <div class="map-header">
+                        <h3>Mapa Interactivo</h3>
+                        <button class="btn btn-outline btn-sm" onclick="toggleMapFullscreen()">
+                            <i class="fas fa-expand"></i>
+                            Pantalla Completa
+                        </button>
+                    </div>
+                    <div id="veterinaryMap" class="map-container">
+                        <!-- Map will be loaded here -->
+                        <div class="map-placeholder">
+                            <i class="fas fa-map"></i>
+                            <p>Cargando mapa...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Stats -->
+            <div class="finder-stats">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-clinic-medical"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h4 id="totalVets">12</h4>
+                        <p>Veterinarias Registradas</p>
+                    </div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h4 id="openNow">8</h4>
+                        <p>Abiertas Ahora</p>
+                    </div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h4 id="emergencyVets">3</h4>
+                        <p>Emergencias 24h</p>
+                    </div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h4 id="avgRating">4.6</h4>
+                        <p>Calificación Promedio</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modals -->
+    <div id="addVetModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Agregar Nueva Veterinaria</h2>
+                <button class="modal-close" onclick="closeModal('addVetModal')">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form class="modal-form" id="addVetForm">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Nombre de la Clínica</label>
+                        <input type="text" class="form-input" name="name" placeholder="Ej: Clínica Veterinaria San Martín" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Teléfono</label>
+                        <input type="tel" class="form-input" name="phone" placeholder="+56 9 1234 5678" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" class="form-input" name="email" placeholder="contacto@veterinaria.cl">
+                    </div>
+                    <div class="form-group">
+                        <label>Especialidad Principal</label>
+                        <select class="form-select" name="specialty" required>
+                            <option value="">Seleccionar...</option>
+                            <option value="general">Medicina General</option>
+                            <option value="surgery">Cirugía</option>
+                            <option value="exotic">Animales Exóticos</option>
+                            <option value="emergency">Emergencias 24h</option>
+                            <option value="dentistry">Odontología</option>
+                        </select>
+                    </div>
+                    <div class="form-group full-width">
+                        <label>Dirección</label>
+                        <input type="text" class="form-input" name="address" placeholder="Av. Providencia 1234, Santiago" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Horario de Atención</label>
+                        <input type="text" class="form-input" name="hours" placeholder="Lun-Vie 9:00-18:00">
+                    </div>
+                    <div class="form-group">
+                        <label>Sitio Web</label>
+                        <input type="url" class="form-input" name="website" placeholder="https://www.veterinaria.cl">
+                    </div>
+                    <div class="form-group full-width">
+                        <label>Descripción</label>
+                        <textarea class="form-textarea" name="description" placeholder="Breve descripción de servicios y especialidades..."></textarea>
+                    </div>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary" onclick="closeModal('addVetModal')">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Agregar Veterinaria</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Veterinary Detail Modal -->
+    <div id="vetDetailModal" class="modal">
+        <div class="modal-content modal-large">
+            <div class="modal-header">
+                <h2 id="vetDetailName">Detalle de Veterinaria</h2>
+                <button class="modal-close" onclick="closeModal('vetDetailModal')">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="vet-detail-content">
+                <!-- Content will be loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Send Case Modal -->
+    <div id="sendCaseModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Enviar Caso a Veterinaria</h2>
+                <button class="modal-close" onclick="closeModal('sendCaseModal')">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="case-summary">
+                <h3>Resumen del Caso</h3>
+                <div id="caseSummaryContent">
+                    <!-- Case summary will be loaded here -->
+                </div>
+            </div>
+            <form class="modal-form" id="sendCaseForm">
+                <div class="form-group">
+                    <label>Mensaje Adicional (Opcional)</label>
+                    <textarea class="form-textarea" name="additionalMessage" placeholder="Información adicional que desees compartir con el veterinario..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Método de Contacto Preferido</label>
+                    <select class="form-select" name="contactMethod" required>
+                        <option value="phone">Llamada Telefónica</option>
+                        <option value="whatsapp">WhatsApp</option>
+                        <option value="email">Email</option>
+                    </select>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary" onclick="closeModal('sendCaseModal')">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Enviar Caso</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div id="addPetModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Agregar Nueva Mascota</h2>
+                <button class="modal-close" onclick="closeModal('addPetModal')">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form class="modal-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Nombre de la mascota</label>
+                        <input type="text" class="form-input" placeholder="Ej: Max">
+                    </div>
+                    <div class="form-group">
+                        <label>Especie</label>
+                        <select class="form-select">
+                            <option>Canino</option>
+                            <option>Felino</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Raza</label>
+                        <input type="text" class="form-input" placeholder="Ej: Golden Retriever">
+                    </div>
+                    <div class="form-group">
+                        <label>Edad</label>
+                        <input type="number" class="form-input" placeholder="Años">
+                    </div>
+                    <div class="form-group">
+                        <label>Peso actual</label>
+                        <input type="number" class="form-input" placeholder="Kg">
+                    </div>
+                    <div class="form-group">
+                        <label>Dueño</label>
+                        <input type="text" class="form-input" placeholder="Nombre del propietario">
+                    </div>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary" onclick="closeModal('addPetModal')">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Agregar Mascota</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="uploadPhotoModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Subir Foto de Mascota</h2>
+                <button class="modal-close" onclick="closeModal('uploadPhotoModal')">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="upload-container">
+                <div class="upload-area">
+                    <div class="upload-icon">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                    </div>
+                    <h3>Arrastra una foto aquí</h3>
+                    <p>o haz clic para seleccionar desde tu dispositivo</p>
+                    <input type="file" accept="image/*" style="display: none;">
+                    <button type="button" class="btn btn-outline">Seleccionar Archivo</button>
+                </div>
+                <div class="upload-info">
+                    <h4>Consejos para mejores resultados:</h4>
+                    <ul>
+                        <li>Usa buena iluminación</li>
+                        <li>Foto completa del animal</li>
+                        <li>Posición lateral preferible</li>
+                        <li>Formato JPG o PNG</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <button type="button" class="btn btn-secondary" onclick="closeModal('uploadPhotoModal')">Cancelar</button>
+                <button type="button" class="btn btn-primary">Analizar Peso</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="newAppointmentModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Nueva Cita</h2>
+                <button class="modal-close" onclick="closeModal('newAppointmentModal')">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form class="modal-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Nombre del dueño</label>
+                        <input type="text" class="form-input" placeholder="Ej: Carlos Mendoza">
+                    </div>
+                    <div class="form-group">
+                        <label>Nombre de la mascota</label>
+                        <input type="text" class="form-input" placeholder="Ej: Max">
+                    </div>
+                    <div class="form-group">
+                        <label>Fecha</label>
+                        <input type="date" class="form-input">
+                    </div>
+                    <div class="form-group">
+                        <label>Hora</label>
+                        <input type="time" class="form-input">
+                    </div>
+                    <div class="form-group full-width">
+                        <label>Tipo de consulta</label>
+                        <select class="form-select">
+                            <option>Control General</option>
+                            <option>Vacunación</option>
+                            <option>Emergencia</option>
+                            <option>Cirugía</option>
+                            <option>Seguimiento</option>
+                        </select>
+                    </div>
+                    <div class="form-group full-width">
+                        <label>Notas adicionales</label>
+                        <textarea class="form-textarea" placeholder="Información adicional sobre la cita..."></textarea>
+                    </div>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary" onclick="closeModal('newAppointmentModal')">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Agendar Cita</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="veterinary-finder.js"></script>
+    <script src="veterinary-data.js"></script>
+</body>
+</html>
